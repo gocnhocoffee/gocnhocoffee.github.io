@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Góc Nhỏ Coffee – Cà phê &amp; Không gian thư giãn</title>
+<style>
+:root{--bg:#f6efe6;--surface:#fffaf3;--text:#2a1d15;--muted:#6f5a4b;--line:#e4d6c4;--brand:#4a2c1a;--brandtext:#fff;--accent:#c0733a;--soft:#ecdcc6;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1c1410;--surface:#271c16;--text:#f3e9dd;--muted:#bba896;--line:#3b2d24;--brand:#e0a06a;--brandtext:#1c1410;--accent:#e0a06a;--soft:#2f231b;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1c1410;--surface:#271c16;--text:#f3e9dd;--muted:#bba896;--line:#3b2d24;--brand:#e0a06a;--brandtext:#1c1410;--accent:#e0a06a;--soft:#2f231b;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(70px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.15;margin:0 0 .5em}
+h1{font-size:clamp(2.3rem,7vw,4rem)}h2{font-size:clamp(1.7rem,4vw,2.4rem)}h3{font-size:1.15rem;margin:0}
+.wrap{max-width:1050px;margin:0 auto;padding:0 20px}
+section{padding:64px 0}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:Georgia,serif;font-weight:700;font-size:1.3rem;text-decoration:none;color:var(--text)}
+nav{display:flex;gap:22px;font-size:.95rem}
+nav a{text-decoration:none;color:var(--muted)}nav a:hover{color:var(--text)}
+@media(max-width:640px){nav{gap:14px;font-size:.85rem}.logo{font-size:1.1rem}}
+.btn{display:inline-block;background:var(--brand);color:var(--brandtext);padding:13px 26px;border-radius:999px;text-decoration:none;font-weight:600}
+.btn.ghost{background:transparent;color:var(--text);border:1.5px solid var(--accent)}
+.eyebrow{color:var(--accent);font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;margin-bottom:10px}
+.hero{padding:70px 0 50px}
+.hero .grid{display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center}
+@media(max-width:760px){.hero .grid{grid-template-columns:1fr}}
+.lead{color:var(--muted);font-size:1.12rem;max-width:520px}
+.row{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.cup{aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,var(--soft),var(--accent));display:grid;place-items:center;max-width:340px;width:100%;margin:0 auto}
+.cup svg{width:62%}
+.alt{background:var(--soft)}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:26px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:24px}
+.card p{color:var(--muted);margin:6px 0 0;font-size:.95rem}
+.menu{display:grid;gap:0;margin-top:24px;background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.item{display:flex;justify-content:space-between;gap:16px;padding:16px 22px;border-bottom:1px solid var(--line)}
+.item:last-child{border:0}
+.item small{display:block;color:var(--muted)}
+.price{font-weight:700;color:var(--accent);white-space:nowrap}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
+.tab{border:1px solid var(--line);background:var(--surface);color:var(--text);padding:8px 18px;border-radius:999px;cursor:pointer;font:inherit}
+.tab.on{background:var(--brand);color:var(--brandtext);border-color:var(--brand)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+.hours div{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px dashed var(--line)}
+footer{padding:26px 0;text-align:center;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<header><div class="wrap bar"><a class="logo" href="#top">☕ Góc Nhỏ</a>
+<nav><a href="#gioi-thieu">Giới thiệu</a><a href="#menu">Thực đơn</a><a href="#lien-he">Liên hệ</a></nav></div></header>
+<main id="top">
+<section class="hero"><div class="wrap grid">
+<div><div class="eyebrow">Cà phê &amp; không gian thư giãn</div>
+<h1>Một góc nhỏ, một ly cà phê, một ngày chậm lại.</h1>
+<p class="lead">Góc Nhỏ Coffee phục vụ cà phê rang xay thơm đậm, trà trái cây tươi mát và bánh ngọt làm mỗi sáng, trong một không gian ấm áp để bạn làm việc, trò chuyện hoặc chỉ ngồi yên.</p>
+<div class="row"><a class="btn" href="#menu">Xem thực đơn</a><a class="btn ghost" href="#lien-he">Tìm quán</a></div></div>
+<div class="cup" aria-hidden="true"><svg viewBox="0 0 200 200"><path d="M50 80h90v40a40 40 0 0 1-40 40h-10a40 40 0 0 1-40-40z" fill="#fffaf3"/><path d="M140 92h14a16 16 0 0 1 0 32h-14" fill="none" stroke="#fffaf3" stroke-width="9"/><path d="M80 66c-8-10 8-16 0-28M105 66c-8-10 8-16 0-28" stroke="#fffaf3" stroke-width="6" fill="none" stroke-linecap="round" opacity=".8"/><ellipse cx="95" cy="82" rx="42" ry="6" fill="#4a2c1a"/></svg></div>
+</div></section>
+
+<section id="gioi-thieu" class="alt"><div class="wrap"><div class="eyebrow">Giới thiệu</div><h2>Vì sao chọn Góc Nhỏ</h2>
+<div class="grid3">
+<div class="card"><h3>🌱 Hạt cà phê chọn lọc</h3><p>Rang vừa phải, giữ trọn hương vị tự nhiên của hạt.</p></div>
+<div class="card"><h3>🥐 Bánh làm trong ngày</h3><p>Nướng mỗi sáng, ăn kèm đồ uống rất hợp.</p></div>
+<div class="card"><h3>📶 Chỗ ngồi thoải mái</h3><p>Wi‑Fi, ổ điện và ánh sáng dịu cho người làm việc.</p></div>
+</div></div></section>
+
+<section id="menu"><div class="wrap"><div class="eyebrow">Thực đơn</div><h2>Chọn món yêu thích</h2>
+<div class="tabs" id="tabs"><button class="tab on" data-k="cf">Cà phê</button><button class="tab" data-k="tr">Trà &amp; nước</button><button class="tab" data-k="bk">Bánh</button></div>
+<div class="menu" id="list"></div>
+<p style="color:var(--muted);font-size:.9rem;margin-top:12px">Giá minh họa, vui lòng cập nhật theo giá thực tế của quán.</p></div></section>
+
+<section id="lien-he" class="alt"><div class="wrap two">
+<div><div class="eyebrow">Liên hệ</div><h2>Ghé Góc Nhỏ nhé</h2>
+<p style="color:var(--muted)">Địa chỉ: 12 Đường Mẫu, Quận 1, TP. Hồ Chí Minh (địa chỉ minh họa).<br>Điện thoại: 0900 000 000</p></div>
+<div class="card hours"><h3 style="margin-bottom:10px">Giờ mở cửa</h3>
+<div><span>Thứ Hai – Thứ Sáu</span><b>7:00 – 22:00</b></div>
+<div><span>Thứ Bảy – Chủ Nhật</span><b>8:00 – 23:00</b></div></div>
+</div></section>
+</main>
+<footer><div class="wrap">© Góc Nhỏ Coffee. Thông tin minh họa.</div></footer>
+<script>
+var data={cf:[["Cà phê đen","Đậm, ít ngọt","29.000đ"],["Bạc xỉu","Sữa béo, cà phê nhẹ","35.000đ"],["Latte","Espresso và sữa tươi","45.000đ"],["Cold brew","Ủ lạnh 12 giờ","49.000đ"]],
+tr:[["Trà đào cam sả","Thanh mát","42.000đ"],["Trà vải","Hương vải thơm","42.000đ"],["Nước cam tươi","Không đường thêm","39.000đ"]],
+bk:[["Croissant bơ","Giòn, thơm bơ","35.000đ"],["Tiramisu","Mềm mịn","45.000đ"],["Bánh chuối nướng","Kiểu truyền thống","30.000đ"]]};
+var list=document.getElementById('list');
+function show(k){list.innerHTML=data[k].map(function(i){return '<div class="item"><div><b>'+i[0]+'</b><small>'+i[1]+'</small></div><div class="price">'+i[2]+'</div></div>'}).join('')}
+document.getElementById('tabs').onclick=function(e){var b=e.target.closest('.tab');if(!b)return;document.querySelectorAll('.tab').forEach(function(t){t.classList.remove('on')});b.classList.add('on');show(b.dataset.k)};
+show('cf');
+</script>
+</body>
+</html>
